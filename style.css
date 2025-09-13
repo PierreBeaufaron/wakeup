@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Over+the+Rainbow&family=Permanent+Marker&family=Rock+Salt&display=swap');
+
+html, body { 
+    height: 100%;
+    font-family: 'Montserrat';
+}
+
+body {
+  background: url('files/background.jpg') center / cover no-repeat;
+}
+
+h1 {
+    padding-top: 25px;
+    text-align: center;
+    font-size: 70px;
+    letter-spacing: 2px;
+    color: #fff;
+    text-shadow: 3px 5px 16px rgba(0, 0, 0, 0.2);
+}
+
+.wrapper {
+    background: #ffffff;
+    width: 300px;
+    border-radius: 15px;
+    border: solid 1px #dcdcdc;
+    margin-top: -200px;
+    margin-left: -200px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 3px 5px 16px rgba(0, 0, 0, 0.2);
+}
+
+.wrapper > h2 {
+    letter-spacing: 2px;
+    font-size: 40px;
+}
+
+.selection {
+    display: flex;
+    width: 300px;
+    justify-content: space-between;
+}
+
+.selection.disable {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.selection .select-container {
+    padding: 0 40px 0 15px;
+    border-radius: 5px;
+    border: solid 1px #dcdcdc;
+}
+
+.selection .select-container > select {
+    width: 130%;
+    height: 50px;
+    font-size: 20px;
+    border: none;
+    outline: none;
+    color: #787878;
+}
+
+.wrapper p {
+    margin-bottom: 0;
+}
+
+*.wrapper p {
+    width: 100%;
+}
+.wrapper p button {
+    width: 100%;
+    background-color: #91b293;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.wrapper p button:hover {
+    background-color: #7e9b80;
+    cursor: pointer;
+}

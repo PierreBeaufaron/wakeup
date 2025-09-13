@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eve lève-toi !</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>00:00:00</h1>
+    <div class="wrapper">
+        <div>
+            <img src="files/clock.svg" alt="clock" width="100" height="auto">
+        </div>
+        <h2>00:00</h2>
+            <div class="selection">
+                <div class="select-container">
+                    <select id="hour" name="hour">
+                        <option value="heure" selected hidden>Heures</option>
+                    </select>
+                </div>
+                <div class="select-container">
+                    <select id="minute" name="minute">
+                        <option value="minute" selected hidden>Minutes</option>
+                    </select>
+                </div>
+            </div>
+            <p><button id="set-alarm">Enregistrer l'alarme</button></p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
